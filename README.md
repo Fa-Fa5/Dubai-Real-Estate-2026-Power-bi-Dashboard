@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard showing where and how property is being sold in Dubai: monthly volume, top areas, off-plan vs ready sales and property types. Built for anyone who needs a quick read of the 2026 sales market.
 
-![Dashboard preview](dashboard.png)
+![Dashboard preview](dashboard(1).png)
 
 
 ## **1. Business Problem**
