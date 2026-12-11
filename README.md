@@ -68,6 +68,8 @@ The dashboard includes:
 
 ## **7. Dashboard Preview**
 
+(dashboard.png)
+
 ## **8. Limitations and Next Steps**
 
 - Covers January to November only; December is not included.
