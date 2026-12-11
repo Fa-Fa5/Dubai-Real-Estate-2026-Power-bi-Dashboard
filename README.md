@@ -2,6 +2,9 @@
 
 An interactive Power BI dashboard showing where and how property is being sold in Dubai: monthly volume, top areas, off-plan vs ready sales and property types. Built for anyone who needs a quick read of the 2026 sales market.
 
+![Dashboard preview](dashboard.png)
+
+
 ## **1. Business Problem**
 
 Dubai's real estate market involves a large volume of property transactions across different property types and time periods. Understanding these transactions can help stakeholders identify market trends, evaluate transaction activity, and gain insights into property market behaviour.
@@ -66,11 +69,7 @@ The dashboard includes:
 
 - Interactive Filters: Filtering by relevant property attributes and transaction periods.
 
-## **7. Dashboard Preview**
-
-(dashboard.png)
-
-## **8. Limitations and Next Steps**
+## **7. Limitations and Next Steps**
 
 - Covers January to November only; December is not included.
 - Sales under AED 1,000 were excluded, so totals may differ from official statistics.
